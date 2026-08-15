@@ -1,0 +1,89 @@
+*{
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: rgba(59, 104, 195, 0.285);
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+header{
+    background-color: #066bf0;
+    color: white;
+}
+
+header h1{
+    position: relative;
+    top: 9px;
+    left: 30px;
+    margin: 0;
+    padding: 10px;
+}
+
+.menu{
+    background-color: rgb(2, 2, 170);
+    list-style: none;
+}
+
+.menu li{
+    display: inline-block;
+    padding: 10px;
+    position: relative;
+    right: 10px;
+}
+main{
+    
+    float: left;
+    width: 65%;
+    margin: 0 ;
+}
+.caja{
+    background-color: white;
+    border: 1px solid rgba(2, 66, 170, 0.402);
+    margin: 15px;
+    margin-left: 30px;
+}
+.caja-grande{
+    background-color: white;
+    border: 1px solid rgba(2, 66, 170, 0.402);
+    margin: 15px;
+    margin-left: 30px;
+}
+.caja-interna{
+    border: 1px solid rgba(2, 66, 170, 0.402);
+    margin: 10px;
+}
+.noticia{
+    background-color: white;
+    padding: 1px;
+    margin: 10px;
+
+}
+.noticia h2{
+    padding: 5px;
+    margin-top: 0;
+    border: 1px solid rgba(2, 66, 170, 0.402);
+    background-color: rgba(2, 66, 170, 0.402);
+    color: rgb(2, 2, 95);
+}
+.noticia2{
+    background-color: white;
+    padding: 1px;
+}
+.noticia2 h2{
+    padding: 5px;
+    margin-top: 0;
+    border: 1px solid rgba(2, 66, 170, 0.402);
+    background-color: rgba(2, 66, 170, 0.402);
+    list-style: none;
+    color: rgb(2, 2, 95);
+}
+aside{
+    position: relative;
+    float: right;
+    width: 30%;
+    background-color: chocolate;
+    margin-right: 30px;
+}
