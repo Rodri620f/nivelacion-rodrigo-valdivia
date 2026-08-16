@@ -1,0 +1,118 @@
+*{
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    position: relative;
+    background-color: rgba(59, 104, 195, 0.285);
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+header{
+    background-color: #066bf0;
+    color: white;
+}
+
+header h1{
+    position: relative;
+    top: 9px;
+    left: 30px;
+    margin: 0;
+    padding: 10px;
+}
+
+.menu{
+    background-color: rgb(2, 2, 170);
+    list-style: none;
+}
+
+.menu li{
+    display: inline-block;
+    padding: 10px;
+    position: relative;
+    right: 10px;
+}
+
+main{
+    float: left;
+    width: 68%;
+    margin-left: 2%;
+}
+
+.caja{
+    background-color: white;
+    border: 1px solid rgba(2, 66, 170, 0.402);
+    margin: 15px 30px 15px 30px;
+}
+
+.caja-grande{
+    background-color: white;
+    border: 1px solid rgba(2, 66, 170, 0.402);
+    margin: 15px 30px 15px 30px;
+}
+
+.caja-interna{
+    border: 1px solid rgba(2, 66, 170, 0.402);
+    margin: 10px;
+}
+
+.noticia{
+    background-color: white;
+    padding: 1px;
+    margin: 10px;
+    line-height: 1.5;
+
+}
+
+.noticia h2{
+    padding: 5px;
+    margin-top: 0;
+    border: 1px solid rgba(2, 66, 170, 0.402);
+    background-color: rgba(2, 66, 170, 0.402);
+    color: rgb(2, 2, 95);
+}
+
+.noticia2{
+    background-color: white;
+    padding: 1px;
+    margin-bottom: 20px;
+}
+
+.noticia2 h2{
+    padding: 5px;
+    margin-top: 0;
+    border: 1px solid rgba(2, 66, 170, 0.402);
+    background-color: rgba(2, 66, 170, 0.402);
+    color: rgb(2, 2, 95);
+}
+
+.noticia2 p{
+    margin: 10px;
+    line-height: 1.5;
+}
+
+aside{
+    top: 15px;
+    position: relative;
+    float: right;
+    width: 27%;
+    height: 550px;
+    background-color: chocolate;
+    margin-right: 3%;
+}
+aside p{
+    margin: 10px;
+    line-height: 1.5;
+}
+footer{
+    clear: both;
+    width: 100%;
+    margin: 0 auto;
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
